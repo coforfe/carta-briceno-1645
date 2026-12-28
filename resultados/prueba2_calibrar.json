@@ -1,0 +1,14 @@
+{
+ "fase": "calibrar",
+ "signos_mitad1": 163,
+ "letras_alineadas": 304,
+ "letras_total": 523,
+ "signos_en_tabla": 28,
+ "positivo_misma_mitad": {
+  "signos": 163,
+  "con_valor": 0.613,
+  "parecido": 0.587,
+  "barajadas_p99": 0.302,
+  "barajadas_max": 0.308
+ }
+}

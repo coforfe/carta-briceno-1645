@@ -1,0 +1,18 @@
+{
+ "fase": "comprobar",
+ "letras_descifrado": 523,
+ "tablaA": {
+  "signos": 312,
+  "con_valor": 0.567,
+  "parecido": 0.185,
+  "barajadas_p99": 0.267,
+  "barajadas_max": 0.324
+ },
+ "tablaB": {
+  "signos": 312,
+  "con_valor": 0.753,
+  "parecido": 0.14,
+  "barajadas_p99": 0.259,
+  "barajadas_max": 0.302
+ }
+}

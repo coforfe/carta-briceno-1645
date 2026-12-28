@@ -1,0 +1,24 @@
+# Carta de Felipe IV a Antonio Briceño, Madrid 31-XII-1645, cifra. Imagen 002. Lector A (subagente Claude), a ciegas, 2026-12-29, protocolo v1.
+# Notas del lector A (convenciones propias, explicadas en el informe):
+#  - «l» dentro de una sílaba (el, al, ul, mul, pal, lo, le, la, li) es siempre la l de lazo largo: sube por encima del renglón y baja en curva grande («ʃ» o «(») por debajo, cerrando en lazo o gancho. No se ha visto ninguna l corta.
+#  - «L» es solo el gancho suelto «∠» (trazo diagonal largo con pie en gancho), visto una vez (002_16).
+#  - «x-» es una x grande: curva «ɔ» atravesada por un trazo diagonal largo que sobresale arriba y abajo; «x» es la x pequeña (la de «xo», «xa»).
+#  - «o-» es una o atravesada por una raya horizontal (como «θ»). «^o» sobre L y 29 en 002_16 es esa misma o cruzada, volada.
+#  - «50» es la S corta (igual que el 5 de 54, 56, 57) seguida de o; «so», «sa», «se», «si», «su» llevan la s alta con mancha al pie.
+002_01: [claro: Don Antonio Briceño Ronquillo, del mi Consº de Castilla.] o-. me. ul
+002_02: pal /? h. 60 se x- 2 h xo. el 53. me 22. me ul. mul me. a at 18 vi 2
+002_03: 60 se x- n. y. m. ro it si m. 46. ot. el. a xa 18 me 8 se x- al sa va
+002_04: lo. xo 8. 54 18. 58. 8. 60. al. 50. et vi lo. vo 18. 31. 47. el. 56. 8. 26 60.
+002_05: 54 11. me 18 se 22. me ya 26 m 22. p. 11 ve xo 26. me 8. vo 18. 47. al
+002_06: y. 2. 50. at xa 8. vo sa 8. me su sa 18. 57 la g 26 50 at xo. 8
+002_07: x. 11. 46 vi 2. 48. 8 26 60 so 18. me le 8. el 40. 48' vo 48. vi lo.
+002_08: vo 18. r. at xa. 50. y. o- x- 2. se 78? x. y 40 lo. 53. 22. 46 ve
+002_09: sa. it m. 26. vo 17. 31. 47. el 56. 22 11. y 57. ot 8. er. pal /? h
+002_10: n 18. 13 xu so. 50 at 60. 11. 8. 56. n. 8. 2. g? 31 22. 57 lo. me
+002_11: 11 h. xo. 26. me n 8. 2. el 56. 18. le 22. 2 su. 31. 2. 57 59? g
+002_12: el. m. va si m. 46. 8. m 53. 22. 59. 45. 8. xa n 18. 56. 18 vi el
+002_13: me. a. at 18. ve. se 8. 26 xo 60. 22. 11. x sa 18 xa. 50 y. me
+002_14: se. al lo xa. 26. m. vo 18 55. 18. 55. 8. 31. at 8. vo yo. xe. vo.
+002_15: 18. 8. 55. 2 su sa 18. 57 la g. o- 26. ye. 2. 32. sa et. n. 8. me h.
+002_16: 22. 11. vi. L^o 33. 29^o le. 8. 56. me 8 50 mat 26. me x- 2. 31. 22. f-?
+002_17: xo. 8. m 37. vi m 8. 60 se m 8. li ve. el er. o-. [claro: De Madrid]

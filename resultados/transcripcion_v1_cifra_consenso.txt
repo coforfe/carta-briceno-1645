@@ -1,0 +1,19 @@
+# Consenso mecánico de los lectores A y B (analisis/consenso_cifra.py). 312 signos; 293 iguales en las dos copias.
+# Fuera por no coincidir en número: 002_01: A «-» / B «L» | 002_02: A «-» / B «L» | 002_02: A «-» / B «L» | 002_02: A «ul.» / B «ul L.» | 002_02: A «-» / B «L» | 002_03: A «el.» / B «el L.» | 002_03: A «-» / B «L» | 002_04: A «lo.» / B «L o.» | 002_04: A «al.» / B «al L.» | 002_04: A «lo.» / B «L o.» | 002_04: A «el.» / B «el L.» | 002_05: A «-» / B «L» | 002_07: A «le» / B «L e» | 002_07: A «-» / B «L» | 002_07: A «lo.» / B «L o.» | 002_08: A «lo.» / B «L o.» | 002_09: A «-» / B «L» | 002_09: A «-» / B «L» | 002_10: A «lo.» / B «L o.» | 002_11: A «-» / B «L» | 002_11: A «le» / B «L e» | 002_12: A «el.» / B «el L.» | 002_12: A «el» / B «al L» | 002_14: A «lo» / B «L L o» | 002_16: A «29^o le.» / B «29^D L e.» | 002_17: A «li» / B «L i» | 002_17: A «-» / B «L»
+002_01: o-.? me. ul
+002_02: pal / h. 60 se x- 2 h xo. el 53. me 22. me mul me. a at 18 vi 2
+002_03: 60 se x- n. y. m. ro? it? si m. 46. ot. a xa 18 me 8 se x- al sa va
+002_04: xo 8. 54 18. 58. 8. 60. 50. et vi vo 18. 31. 47. 56. 8. 26 60.
+002_05: 54 11. me 18 se 22. me ya 26 m 22. p. 11 ve xo 26. me 8. vo 18. 47. al
+002_06: y. 2. 50. at xa 8. vo sa? 8. me su sa 18. 57 la? g? 26 50 at xo. 8
+002_07: x. 11. 46 vi 2. 48. 8 26 60 so 18. me 8. el 40. 48'? vo 48. vi
+002_08: vo 18. r. at xa. 50. y. o-? x- 2. se 78? x. y 40 53. 22. 46 ve
+002_09: sa. it? m. 26. vo 17. 31. 47. el 56. 22 11. y 57. ot 8. er. pal / h
+002_10: n 18. 13 xu so. 50 at 60. 11. 8. 56. n. 8. 2. g? 31 22. 57 me
+002_11: 11 h. xo. 26. me n 8. 2. el 56. 18. 22. 2 su. 31. 2. 57 59 g
+002_12: m. va si m. 46. 8. m 53. 22. 59. 45. 8. xa n 18. 56. 18 vi
+002_13: me. a. at 18. ve. se 8. 26 xo 60. 22. 11. x sa 18 xa. 50 y. me
+002_14: se. al xa. 26. m. vo 18 55. 18. 55. 8. 31. at 8. vo yo. xe. vo.
+002_15: 18. 8. 55. 2 su sa 18. 57 la? g.? o-? 26. ye. 2. 32. sa et. n. 8. me h.
+002_16: 22. 11. vi.? L^o? 33. 8. 56. me 8? 50 mat 26. me x- 2. 31. 22. f-?
+002_17: xo. 8. m 37. vi m 8. 60 se m 8. ve. el er. o-.?

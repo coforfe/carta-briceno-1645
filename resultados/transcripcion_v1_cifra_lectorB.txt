@@ -1,0 +1,21 @@
+# Carta de Felipe IV a Antonio Briceño, Madrid 31-XII-1645, cifra. Imagen 002. Lector B (subagente Claude), a ciegas, 2026-12-29, protocolo v1.
+# Notas del lector B: L = gancho o lazo largo que baja (en casi todos los casos sale del trazo de la l anterior o entra en la o/e/a/i siguiente, sin separador; se copia aparte).
+# ^D = figura D pequeña (óvalo cruzado por raya horizontal) escrita encima del signo, entre renglones (notación no prevista en el protocolo).
+# 5 en forma «ʃ» que baja (50, 53…) se distingue de la s alta con punto grueso al pie (se, sa, so, su, si).
+002_01: D me. ul L
+002_02: pal L / h. 60 se x- 2 h xo. el L 53. me 22. me ul L. mul L me. a at 18 vi 2
+002_03: 60 se x- n. y. m. 20? rt^o? si m. 46. ot. el L. a xa 18 me 8 se x- al L sa va
+002_04: L o. xo 8. 54 18. 58. 8. 60. al L. 50. et vi L o. vo 18. 31. 47. el L. 56. 8. 26 60.
+002_05: 54 11. me 18 se 22. me ya 26 m 22. p. 11 ve xo 26. me 8. vo 18. 47. al L
+002_06: y. 2. 50. at xa 8. vo sa. 8. me su sa 18. 57 L ag 26 50 at xo. 8
+002_07: x. 11. 46 vi 2. 48. 8 26 60 so 18. me L e 8. el L 40. 48 vo 48. vi L o.
+002_08: vo 18. r. at xa. 50. y. D x- 2. se OT? x. y 40 L o. 53. 22. 46 ve
+002_09: sa. rt^o? m. 26. vo 17. 31. 47. el L 56. 22 11. y 57. ot 8. er. pal L / h
+002_10: n 18. 13 xu so. 50 at 60. 11. 8. 56. n. 8. 2. g. 31 22. 57 L o. me
+002_11: 11 h. xo. 26. me n 8. 2. el L 56. 18. L e 22. 2 su. 31. 2. 57 59? g?
+002_12: el L. m. va si m. 46. 8. m 53. 22. 59. 45. 8. xa n 18. 56. 18 vi al L
+002_13: me. a. at 18. ve. se 8. 26 xo 60. 22. 11. x sa 18 xa. 50 y. me
+002_14: se. al L L o xa. 26. m. vo 18 55. 18. 55. 8. 31. at 8. vo yo. xe. vo.
+002_15: 18. 8. 55. 2 su sa 18. 57 L ag. D 26. ye. 2. 32. sa et. n. 8. me h.
+002_16: 22. 11. vi L^D 33.? 29^D L e. 8. 56. me 8. 50 mat 26. me x- 2. 31. 22. f
+002_17: xo. 8. m 37. vi m 8. 60 se m 8. L i ve. el L er. D. [claro: De Madrid]
