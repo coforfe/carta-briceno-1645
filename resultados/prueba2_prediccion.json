@@ -1,0 +1,13 @@
+{
+ "prueba": 2,
+ "titulo": "Tabla sacada solo de la primera mitad de la cifra de Briceño (002_01-002_09, 163 signos) y su descifrado, probada sin cambios en la segunda mitad (002_10-002_17)",
+ "fecha": "2026-12-29",
+ "tabla": "resultados/tabla_mitad1_v1.tsv (28 signos con al menos 2 casos y el 35 % o más), congelada en este commit",
+ "texto_de_comparacion": "el descifrado desde la letra 304 (donde acaba el alineado de la primera mitad) hasta el final",
+ "calibracion": {"positivo_misma_mitad": 0.587, "barajadas_max": 0.308},
+ "P1": "parecido >= máximo de 1.000 barajadas + 0,10",
+ "P2": "parecido >= 0,45 (entre las barajadas, 0,31, y el techo optimista de la misma mitad, 0,59)",
+ "pasa_si": "P1 y P2",
+ "expectativa_escrita_antes": "Dudosa: la tabla es pequeña (28 signos) y cubre el 61 % de la primera mitad; si la segunda usa otros signos, no llegará.",
+ "refuta": "si no se cumple, con esta carta sola no se puede probar una tabla; se describirá el sistema como inferido, sin lectura comprobada"
+}
