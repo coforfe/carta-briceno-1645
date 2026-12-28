@@ -58,3 +58,22 @@ la tabla recoge algo real del sistema, no que la carta se lea con ella. Con una 
 - **Nomenclátor:** 60 = «que» (en el contexto sale «qbe» = «que» normalizado), como en la tabla B de Cárdenas.
 - **Números bajos, los más frecuentes** (8, 18, 2, 22, 26, 11): parecen letras sueltas (8 = «s», 18 = «n», 11 = «e»…), con mucho ruido.
 - Falta: revisarla a mano signo a signo contra el descifrado y escribir la tabla v2 en archivo nuevo.
+
+## Tabla v2, hecha a mano (2026-12-29; edición, no prueba)
+
+`analisis/tabla_v2.py` → `resultados/lectura_tabla_v2.txt`. Hecha con la carta entera y su descifrado, después de las pruebas 1 y 2;
+no queda texto apartado, así que **no es una prueba**: la prueba es la 2, que pasó por poco con la tabla automática de la mitad.
+
+- **Lee la cifra entera** (comprobado): ningún signo sin valor; parecido con el descifrado de la época, 0,941 (la tabla automática
+  de edición v1 daba 0,568).
+- **El sistema** (inferido de esta carta):
+  - sílabas escritas consonante+vocal con la consonante cambiada y la vocal igual: v→c, x→l, y→m, m→d, l→d; la s se queda;
+  - vocal+l se lee vocal+n (al, el, ul = an, en, un); **vocal+t se lee r+vocal** (at, et, it, ot = ra, re, ri, ro); er = el;
+  - números en filas de cinco: 30-34 b, 35-39 f, 40-44 g, 45-49 n, 50-54 p, 55-59 t (37 = fi, 48 = no, 53 = po, 58 = to…);
+  - números bajos y letras sueltas para letras: 2 = a, 8 = s, 11 = e, 18 = n, 22 = r, 26 = i; a = f, g = d, h = l, m = o, n = i, x = u, y = z;
+  - nomenclátor: 60 = «que», mul = «un ministro», f- = «hecho», mat = «cho»; el óvalo cruzado (o-) y el gancho (L) son nulos.
+- **El secretario abrevia:** se salta sílabas que el lector repone (sa-ca = «sacado», pa-re-ci = «parecido», en-te-n-r = «entender»).
+- **Dudas:** `ro` (¿20?) = «p» en *prisionero*; `y` = «z» casi siempre, pero en *remitiros* hace falta «mi»; el final «ce en el» por
+  *dijeren* no cuadra.
+- **Parentesco con Cárdenas 1650 (inferido):** la misma estructura (filas de cinco, sílabas cambiadas, 60 = «que»), con otras
+  consonantes. La prueba 1 mostró que no es la misma tabla.
