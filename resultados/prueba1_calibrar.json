@@ -1,0 +1,24 @@
+{
+ "fase": "calibrar",
+ "tablaB_carta13": {
+  "signos": 539,
+  "con_valor": 0.913,
+  "parecido": 0.81,
+  "barajadas_p99": 0.237,
+  "barajadas_max": 0.246
+ },
+ "tablaA_carta03": {
+  "signos": 1327,
+  "con_valor": 0.94,
+  "parecido": 0.891,
+  "barajadas_p99": 0.191,
+  "barajadas_max": 0.201
+ },
+ "tablaB_carta03_tabla_equivocada": {
+  "signos": 1327,
+  "con_valor": 0.824,
+  "parecido": 0.084,
+  "barajadas_p99": 0.179,
+  "barajadas_max": 0.191
+ }
+}
