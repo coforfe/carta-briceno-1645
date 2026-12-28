@@ -1,0 +1,15 @@
+{
+ "prueba": 1,
+ "titulo": "Las tablas A y B de Cárdenas 1650, congeladas y sin cambios, en la cifra de Felipe IV a Briceño (31-XII-1645) frente a su descifrado de la época",
+ "fecha": "2026-12-29",
+ "tablas": "CartasCardenas1650: analisis/clave_1650_v2.py (A) y resultados/em_B_todas.tsv (B), tal como están en su repositorio publicado",
+ "cifra": "resultados/transcripcion_v1_cifra_consenso.txt: consenso mecánico de dos copias a ciegas (lectores A y B, subagentes), hecho después de este sello",
+ "regla_consenso": "por renglón, emparejando signos con difflib: iguales -> ese signo; distintos en la misma posición -> el del lector A con «?»; signo que solo trae un lector -> fuera (se anota)",
+ "medida": "parecido (SequenceMatcher.ratio) entre lectura y descifrado normalizados, la medida de Cárdenas; control: 1.000 lecturas con los valores barajados entre tipos de signo (semilla 20290001)",
+ "calibracion": {"tablaB_en_su_carta13": 0.81, "tablaA_en_su_carta03": 0.891, "tabla_equivocada": 0.084, "barajadas_max": 0.246},
+ "P1": "para la tabla A o para la B: parecido >= máximo de sus 1.000 barajadas + 0,10",
+ "P2": "esa misma tabla: parecido >= 0,50",
+ "pasa_si": "P1 y P2 con la misma tabla",
+ "expectativa_escrita_antes": "Lo más probable es que no pase: Cárdenas escribía desde Londres al duque del Infantado, y esta carta va de la corte a Roma; cada correspondencia solía tener su cifra. Si pasa, la familia de tablas de Cárdenas era una cifra general de la secretaría de Estado.",
+ "refuta": "si no se cumple, las tablas de Cárdenas no son las de esta carta; se pasa a la prueba 2 (tabla sacada de la primera mitad de la cifra de Briceño, probada en la segunda)"
+}
