@@ -2,12 +2,12 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
+**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1645).**
 
 > **Estado: clave reconstruida desde el descifrado de la época y probada en media carta que no se usó para sacarla (por poco).** La
 > carta ya tenía su descifrado; lo nuevo es la tabla y cómo funciona el sistema. Falta que la revise una persona experta.
 
-**Ir a:** [Lo que sabemos](#lo-que-sabemos) · [La clave](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo) · [Créditos](#créditos-y-licencias)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Lo que sabemos](#lo-que-sabemos) · [La clave](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo) · [Créditos](#créditos-y-licencias)
 
 ## Resumen ejecutivo
 
@@ -37,6 +37,37 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - Si esta tabla se usó en otras cartas de Roma de esos años.
 
 <!-- clave -->
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** En 1645 España y Francia llevaban diez años en guerra, y en Münster se negociaba una paz general con la mediación del papa. Inocencio X había sido elegido el año anterior. El rey escribe a su hombre en Roma con un arma de propaganda: los puntos del papel francés que más podían inquietar al papa y a Venecia.
+
+**Qué preocupaba.** Ganarse al papa. Briceño debía dar a entender a Su Beatitud, «en ocasiones oportunas», la intención de los franceses y cómo rehusaban la paz, «deseándola yo con tantas veras», dice el rey. Y avisar de que había recibido el despacho.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>escribe</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Felipe IV](https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a)**, desde Madrid («Yo el Rey»).
+- *Recibe:* don **Antonio Briceño Ronquillo**, del Consejo de Castilla, que trataba en Roma los asuntos del rey (por la carta).
+- *Se menciona a:* el papa **[Inocencio X](https://es.wikipedia.org/wiki/Inocencio_X)** («Su Santidad», «Su Beatitud»); un ministro de Francia hecho prisionero en Flandes (NO VERIFICADO quién); los venecianos.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Felipe IV:** Diego Velázquez, 1644; Frick Collection. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_%28Vel%C3%A1zquez%29.jpg)
+
+</details>
+
+<!-- /contexto -->
+
 ## La clave y el sistema de cifrado
 
 Tabla v2, escrita a mano en `analisis/tabla_v2.py` con la carta entera y su descifrado (inferido de esta carta):
@@ -107,3 +138,4 @@ Vuelven a escribir los mismos archivos de `resultados/` con el mismo contenido; 
   citando la fuente.
 - El **descifrado** es del secretario de la época; aquí solo se copia.
 - Código: [MIT](LICENSE). Textos, tablas y resultados: [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

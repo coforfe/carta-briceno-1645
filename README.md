@@ -2,12 +2,12 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).**
+**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas#carta-1645).**
 
 > **Status: key rebuilt from the period decipherment and tested on half of the letter that was not used to build it (narrowly).** The
 > letter already had its decipherment; what is new is the table and how the system works. It still needs review by an expert.
 
-**Go to:** [What we know](#what-we-know) · [The key](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it) · [Credits](#credits-and-licences)
+**Go to:** [Context and people](#historical-context-and-people) · [What we know](#what-we-know) · [The key](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it) · [Credits](#credits-and-licences)
 
 ## Executive summary
 
@@ -38,6 +38,37 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - Whether this table was used in other letters to Rome in those years.
 
 <!-- clave -->
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** In 1645 Spain and France had been at war for ten years, and a general peace was being negotiated at Münster with the pope as mediator. Innocent X had been elected the year before. The king writes to his man in Rome with a weapon of propaganda: the points of the French paper most likely to worry the pope and Venice.
+
+**What was worrying them.** Winning over the pope. Briceño was to let His Holiness understand, “on suitable occasions”, the intention of the French and how they refused peace, “while I desire it so earnestly”, says the king. And to confirm that the dispatch had arrived.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>writer</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Philip IV](https://en.wikipedia.org/wiki/Philip_IV_of_Spain)**, from Madrid (“Yo el Rey”).
+- *Recipient:* don **Antonio Briceño Ronquillo**, of the Council of Castile, who handled the king's business in Rome (from the letter).
+- *Mentioned:* Pope **[Innocent X](https://en.wikipedia.org/wiki/Pope_Innocent_X)** (“His Holiness”, “His Beatitude”); a French minister taken prisoner in Flanders (NOT VERIFIED who); the Venetians.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Philip IV:** Diego Velázquez, 1644; Frick Collection. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_%28Vel%C3%A1zquez%29.jpg)
+
+</details>
+
+<!-- /contexto -->
+
 ## The key and the cipher system
 
 Table v2, written by hand in `analisis/tabla_v2.py` from the whole letter and its decipherment (inferred from this letter):
@@ -109,3 +140,4 @@ They rewrite the same files in `resultados/` with the same content; `resultados/
   attribution.
 - The **decipherment** is by the period secretary; here it is only copied.
 - Code: [MIT](LICENSE). Texts, tables and results: [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
