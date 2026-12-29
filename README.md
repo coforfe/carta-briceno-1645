@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas#carta-1645).**
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas#carta-1645).**
 
 > **Status: key rebuilt from the period decipherment and tested on half of the letter that was not used to build it (narrowly).** The
 > letter already had its decipherment; what is new is the table and how the system works. It still needs review by an expert.

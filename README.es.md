@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1645).**
+**Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1645).**
 
 > **Estado: clave reconstruida desde el descifrado de la época y probada en media carta que no se usó para sacarla (por poco).** La
 > carta ya tenía su descifrado; lo nuevo es la tabla y cómo funciona el sistema. Falta que la revise una persona experta.
