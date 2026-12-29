@@ -28,12 +28,15 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Qué dice** (descifrado de la época): que del papel del ministro francés «se han sacado los puntos que han parecido convenientes y que
   pueden ser de mayor recelo y desconfianza para las cosas de su Santidad y para los venecianos», que el rey lo remite para que Briceño dé
   a entender al papa «la intención de franceses y lo que rehúsan la paz, deseándola yo con tantas veras», y que avise del recibo.
-- **La clave lee toda la cifra:** con la tabla v2 todos los signos tienen valor, y la lectura coincide en un 94 % con el descifrado.
+- **La clave lee toda la cifra:** con la tabla v3 todos los signos tienen valor y salen enteras 119 de las 122 palabras del descifrado.
+  Es edición, no prueba: la tabla está hecha con la carta entera.
 - **Es de la misma familia que las tablas de Cárdenas (Londres, 1650), pero no es la misma:** las de Cárdenas no leen esta carta (prueba 1).
 
 ### Lo que no sabemos
 
-- Tres detalles: el signo que da la «p» de *prisionero*, el «mi» de *remitiros* y el final *dijeren*.
+- Por qué fallan tres palabras. Parecen descuidos al escribir (inferido): 47 («ni») donde *desconfianza* pide 37 («fi»), «y» donde
+  *remitiros* pide «yi» («mi»), y *dice* donde el descifrado pone *dizen*.
+- Si el último signo de la línea 12 es «ol», como pide *intención*: es lo más probable, pero no seguro.
 - Si esta tabla se usó en otras cartas de Roma de esos años.
 
 <!-- clave -->
@@ -70,23 +73,48 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 
 ## La clave y el sistema de cifrado
 
-Tabla v2, escrita a mano en `analisis/tabla_v2.py` con la carta entera y su descifrado (inferido de esta carta):
+Tabla v3, escrita a mano en `analisis/tabla_v3.py` con la carta entera y su descifrado (inferido de esta carta). Cada signo con su valor y
+las veces que sale, en `resultados/tabla_v3.tsv`:
 
 | Tipo | Cómo se lee | Ejemplos |
 |:---:|:---|:---|
-| Sílaba consonante + vocal | Cambia la consonante y se queda la vocal: v→c, x→l, y→m, m→d, l→d; la s se queda | vo = «co», xa = «la», ya = «ma», me = «de», la = «da» |
-| Vocal + l | Se lee vocal + n | al = «an», el = «en», ul = «un» |
+| Sílaba consonante + vocal | Cambia la consonante y se queda la vocal: v→c, x→l, y→m, l→d; la s se queda | vo = «co», xa = «la», ya = «ma»; la, le, li, lo = «da», «de», «di», «do» |
+| Otro signo para «de» | El más usado de la carta para esa sílaba | me = «de» |
+| Vocal + l | Se lee vocal + n | al = «an», el = «en», ol = «on» (probable), ul = «un» |
 | Vocal + t | Se lee al revés, con r | at = «ra», et = «re», it = «ri», ot = «ro» |
 | Números en filas de cinco | Cada fila es una consonante con a, e, i, o, u | 30-34 b, 35-39 f, 40-44 g, 45-49 n, 50-54 p, 55-59 t (53 = «po», 58 = «to») |
-| Números bajos y letras sueltas | Una letra | 2 = a, 8 = s, 11 = e, 18 = n, 22 = r, 26 = i; a = f, g = d, h = l, m = o, n = i, x = u, y = z |
-| Nomenclátor | Una palabra o un trozo | 60 = «que», mul = «un ministro», f- (f cruzada) = «hecho» |
-| Nulos | Nada | el óvalo cruzado y el gancho suelto |
+| Números bajos y letras sueltas | Una letra | 2 = a, 8 = s, 11 = e, 18 = n, 20 = p, 22 = r, 26 = i; a = f, g = d, h = l, m = o, n = i, x = u, y = z |
+| Nomenclátor | Una palabra o un trozo | 60 = «que», mul = «ministro», f- (f cruzada) = «hecho» |
+| Sin sonido | El óvalo cruzado (θ) separa frases; escrito encima de otro signo, parece anularlo (inferido, dos casos) | θ al empezar, tras *paz*, tras *Santidad* y al acabar; encima del gancho y del 29, en la línea 16 |
 
-El secretario **abrevia**: se salta sílabas que el lector repone («sa-ca» por *sacado*, «pa-re-ci» por *parecido*).
+El secretario **no abrevia**, aunque lo dijimos en la primera versión: las sílabas que faltaban (*saca-do*, *pareci-do*) están en la carta, y
+las había perdido nuestra copia. Lo vio [Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4892).
 <!-- /clave -->
 
 <!-- cambios -->
 ## Cambios recientes y conclusiones
+
+### La clave, corregida con la ayuda de Cyphersolver · 29 de diciembre de 2026
+
+![Los cuatro sitios que pidió mirar Cyphersolver, ampliados](docs/img/cuatro_signos.png)
+
+*Los cuatro sitios dudosos, en la foto. Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.7,D.17(1-3) (PARES); recortada y
+ampliada.*
+
+- **Un error nuestro.** Decíamos que el secretario se saltaba sílabas. No es verdad: nuestra copia de consenso había perdido 27 tramos en los
+  que los dos lectores escribían distinto la l de lazo. Lo vio [Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4892), que ya tiene la carta en su
+  colección ([`briceno1645`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645)).
+- **Tres valores nuevos, suyos:** le = «de», li = «di», lo = «do», en la misma fila que la = «da». También es suyo el 20 = «p» (*prisionero*), que
+  nosotros copiábamos «ro».
+- **El parecido con el descifrado sube de 0,941 a 0,972,** la misma cifra que da Cyphersolver con la copia del lector A.
+- **Los cuatro signos que pidió mirar, en la foto:**
+  - línea 5: es 47, no 37. *Desconfianza* sale «desconnianza», así que parece un descuido del secretario;
+  - línea 9: hay una «y» sola, no «yi». Falta la i de *remitiros*;
+  - línea 12: probablemente «ol», así que sale *intención*;
+  - línea 17: no falta ningún signo. El error era de nuestra copia del descifrado: no dice «se os dijeren el», sino *se os dizen en el*
+    (en este despacho). La letra larga es la z de esa mano, igual que en *hizo* y *Paz*.
+- **mul = «ministro»,** sin el «un», que va escrito delante.
+- **Ahora salen enteras 119 de las 122 palabras.** No es una prueba: la tabla se ha corregido con la carta entera. Las pruebas 1 y 2 no cambian.
 
 ### La clave de Briceño, reconstruida y probada · 29 de diciembre de 2026
 
@@ -115,7 +143,8 @@ Detalle, predicciones selladas (commits 1d32fd2 y 25bd4ef) y límites en [el inf
 - La prueba 2 pasa con poco margen y con una tabla automática de 28 signos. La tabla v2 se hizo con la carta entera: no queda texto
   apartado para probarla.
 - Los lectores a ciegas son subagentes de Claude, no paleógrafos. El descifrado lo copió un solo lector.
-- La copia de consenso deja fuera 27 tramos donde los lectores escribieron distinto la l de lazo.
+- La copia de consenso, la de las pruebas, deja fuera 27 tramos donde los lectores escribieron distinto la l de lazo. La copia de edición
+  (`resultados/transcripcion_v2_cifra_edicion.txt`) los recupera, pero no es una copia ciega.
 
 ## Cómo reproducirlo
 
@@ -128,6 +157,7 @@ python3 -I analisis/consenso_cifra.py .
 python3 -I analisis/prueba_tablas_cardenas.py . ../cartas-cardenas-1650 comprobar
 python3 -I analisis/prueba_mitades.py . comprobar
 python3 -I analisis/tabla_v2.py .
+python3 -I analisis/tabla_v3.py .
 ```
 
 Vuelven a escribir los mismos archivos de `resultados/` con el mismo contenido; `resultados/SHA256SUMS` da sus huellas.

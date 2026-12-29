@@ -28,13 +28,16 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **What it says** (period decipherment): from the French minister's paper "the points that seemed convenient have been extracted, which
   may give most suspicion and distrust in the affairs of His Holiness and of the Venetians"; the king sends it so that Briceño may make the
   Pope understand "the intention of the French and how they refuse peace, while I desire it so earnestly", and asks him to confirm receipt.
-- **The key reads the whole cipher:** with table v2 every sign has a value, and the reading matches the decipherment at 94 %.
+- **The key reads the whole cipher:** with table v3 every sign has a value, and 119 of the 122 words of the decipherment come out whole. This
+  is editing, not a test: the table was made with the whole letter.
 - **It belongs to the same family as the tables of Cárdenas (London, 1650), but it is not the same one:** Cárdenas's tables do not read
   this letter (test 1).
 
 ### What we do not know
 
-- Three details: the sign that gives the "p" of *prisionero*, the "mi" of *remitiros* and the ending *dijeren*.
+- Why three words fail. They look like slips of the pen (inferred): 47 ("ni") where *desconfianza* needs 37 ("fi"), "y" where *remitiros*
+  needs "yi" ("mi"), and *dice* where the decipherment has *dizen*.
+- Whether the last sign of line 12 is "ol", as *intención* needs: it is the most likely reading, but not certain.
 - Whether this table was used in other letters to Rome in those years.
 
 <!-- clave -->
@@ -71,23 +74,48 @@ The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cro
 
 ## The key and the cipher system
 
-Table v2, written by hand in `analisis/tabla_v2.py` from the whole letter and its decipherment (inferred from this letter):
+Table v3, written by hand in `analisis/tabla_v3.py` from the whole letter and its decipherment (inferred from this letter). Each sign with
+its value and count is in `resultados/tabla_v3.tsv`:
 
 | Type | How it is read | Examples |
 |:---:|:---|:---|
-| Consonant + vowel syllable | The consonant changes and the vowel stays: v→c, x→l, y→m, m→d, l→d; s stays | vo = "co", xa = "la", ya = "ma", me = "de", la = "da" |
-| Vowel + l | Read as vowel + n | al = "an", el = "en", ul = "un" |
+| Consonant + vowel syllable | The consonant changes and the vowel stays: v→c, x→l, y→m, l→d; s stays | vo = "co", xa = "la", ya = "ma"; la, le, li, lo = "da", "de", "di", "do" |
+| Another sign for "de" | The one used most in the letter for that syllable | me = "de" |
+| Vowel + l | Read as vowel + n | al = "an", el = "en", ol = "on" (probable), ul = "un" |
 | Vowel + t | Read backwards, with r | at = "ra", et = "re", it = "ri", ot = "ro" |
 | Numbers in rows of five | Each row is a consonant with a, e, i, o, u | 30-34 b, 35-39 f, 40-44 g, 45-49 n, 50-54 p, 55-59 t (53 = "po", 58 = "to") |
-| Low numbers and single letters | One letter | 2 = a, 8 = s, 11 = e, 18 = n, 22 = r, 26 = i; a = f, g = d, h = l, m = o, n = i, x = u, y = z |
-| Nomenclator | A word or a piece of one | 60 = "que", mul = "un ministro", f- (crossed f) = "hecho" |
-| Nulls | Nothing | the crossed oval and the loose hook |
+| Low numbers and single letters | One letter | 2 = a, 8 = s, 11 = e, 18 = n, 20 = p, 22 = r, 26 = i; a = f, g = d, h = l, m = o, n = i, x = u, y = z |
+| Nomenclator | A word or a piece of one | 60 = "que", mul = "ministro", f- (crossed f) = "hecho" |
+| No sound | The crossed oval (θ) separates sentences; written above another sign, it seems to cancel it (inferred, two cases) | θ at the start, after *paz*, after *Santidad* and at the end; above the hook and the 29 in line 16 |
 
-The secretary **abbreviates**: he skips syllables that the reader restores ("sa-ca" for *sacado*, "pa-re-ci" for *parecido*).
+The secretary **does not abbreviate**, although our first version said so: the missing syllables (*saca-do*, *pareci-do*) are in the letter, and
+our copy had lost them. [Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4892) saw it.
 <!-- /clave -->
 
 <!-- cambios -->
 ## Recent changes and conclusions
+
+### The key, corrected with Cyphersolver's help · 29 December 2026
+
+![The four places Cyphersolver asked us to look at, enlarged](docs/img/cuatro_signos.png)
+
+*The four doubtful places in the photograph. Ministerio de Cultura, Archivo Histórico de la Nobleza, OSUNA,CT.7,D.17(1-3) (PARES); cropped and
+enlarged.*
+
+- **A mistake of ours.** We said that the secretary skipped syllables. He does not: our consensus copy had lost 27 stretches where the two
+  readers wrote the looped l differently. [Cyphersolver](https://github.com/dbourdeau/cyphersolver/issues/4892) saw it, and now holds the letter in its
+  collection ([`briceno1645`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/briceno1645)).
+- **Three new values, theirs:** le = "de", li = "di", lo = "do", in the same row as la = "da". So is 20 = "p" (*prisionero*), which we had copied
+  as "ro".
+- **The match with the decipherment rises from 0.941 to 0.972,** the same figure Cyphersolver gets with reader A's copy.
+- **The four signs they asked about, in the photograph:**
+  - line 5: it is 47, not 37. *Desconfianza* comes out as "desconnianza", so it looks like a slip by the secretary;
+  - line 9: there is a "y" alone, not "yi". The i of *remitiros* is missing;
+  - line 12: probably "ol", which gives *intención*;
+  - line 17: no sign is missing. The mistake was in our copy of the decipherment: it does not say "se os dijeren el" but *se os dizen en el*
+    ("that you are told in it", in this dispatch). The long letter is this hand's z, the same as in *hizo* and *Paz*.
+- **mul = "ministro",** without the "un", which is written before it.
+- **Now 119 of the 122 words come out whole.** This is not a test: the table was corrected with the whole letter. Tests 1 and 2 do not change.
 
 ### Briceño's key, rebuilt and tested · 29 December 2026
 
@@ -117,7 +145,8 @@ Details, sealed predictions (commits 1d32fd2 and 25bd4ef) and limits are in [the
 - Test 2 passes by a small margin and with an automatic table of 28 signs. Table v2 was made with the whole letter: there is no
   held-out text left to test it.
 - The blind readers are Claude subagents, not palaeographers. The decipherment was copied by a single reader.
-- The consensus copy leaves out 27 stretches where the readers wrote the looped l differently.
+- The consensus copy, the one used in the tests, leaves out 27 stretches where the readers wrote the looped l differently. The edition copy
+  (`resultados/transcripcion_v2_cifra_edicion.txt`) recovers them, but it is not a blind copy.
 
 ## How to reproduce it
 
@@ -130,6 +159,7 @@ python3 -I analisis/consenso_cifra.py .
 python3 -I analisis/prueba_tablas_cardenas.py . ../cartas-cardenas-1650 comprobar
 python3 -I analisis/prueba_mitades.py . comprobar
 python3 -I analisis/tabla_v2.py .
+python3 -I analisis/tabla_v3.py .
 ```
 
 They rewrite the same files in `resultados/` with the same content; `resultados/SHA256SUMS` gives their hashes.

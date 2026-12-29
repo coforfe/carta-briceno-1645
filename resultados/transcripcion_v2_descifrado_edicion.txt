@@ -1,0 +1,17 @@
+# Descifrado de la época (imagen 003). COPIA DE EDICIÓN v2, 2026-12-29. La copia del lector A (v1), usada en las pruebas, no se toca.
+#  - 003_12: dice «se os dizen en el», no «se os dijeren el». La letra larga es la z de esta mano, igual que en «hizo» y «Paz»; la n final está
+#    corregida con un borrón. Los oficios «que se os dicen en él»: en este despacho.
+#  - 003_01 y 003_12: los trozos en claro se escriben sin corchetes dentro, para que los programas los quiten enteros.
+#  - 003_09: «reusan», claro.
+003_01: [claro: Don Ant.º Ronq.llo a ij(?)] de un papel que se hallo en poder de un
+003_02: Ministro de Francia que se hizo prisionero en Flandes, se han sacado
+003_03: los puntos que han parecido convenientes y que pueden ser
+003_04: de mayor recelo y desconfianza para las cosas de su Sant[ida]d y para
+003_05: los Venecianos y que son de desengaño conocido contra la Paz
+003_06: hase juzgado por necesario y conveniente remitiros el
+003_07: papel incluso para que esteis advertido dello y deis a
+003_08: entender a su Beatitud en ocasiones oportunas la intencion
+003_09: de franceses y lo que reusan la Paz deseandola yo con tan
+003_10: tas veras como le consta a su Sant[ida]d y me avisareis del
+003_11: recivo deste despacho y de haver hecho los oficios que
+003_12: se os dizen en el [claro: de M.d a 31 diz.re 1645]

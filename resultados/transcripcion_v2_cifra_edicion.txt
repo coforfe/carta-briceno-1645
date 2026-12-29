@@ -1,0 +1,30 @@
+# Carta de Felipe IV a Antonio Briceño, Madrid 31-XII-1645, cifra (imagen 002). COPIA DE EDICIÓN v2, 2026-12-29. No es una copia ciega.
+# Parte de la copia del lector A, que escribe la l de lazo unida a su vocal («lo», «el»), y se ha mirado cada diferencia con el lector B en la foto.
+# Por qué: el consenso mecánico v1 dejaba fuera 27 tramos donde los lectores escribían distinto esa l. Lo señaló Cyphersolver (aviso 4892).
+# Las copias de los lectores y el consenso v1, con los que se hicieron las pruebas selladas, no se tocan.
+# Decisiones con la foto delante (y conociendo el descifrado):
+#  - θ = óvalo cruzado por una raya (el lector A lo escribía «o-»; el B, «D»).
+#  - 002_03: «20», no «ro»: el primer trazo es el mismo 2 de los «26» y «22». Lo vio Cyphersolver en nuestro recorte.
+#  - 002_05: el último número es «47», claro. No es 37.
+#  - 002_08: el signo que el lector A copió «78?» y el B «OT?» son dos trazos como sietes con una raya que los cruza: «77-».
+#  - 002_09: tras «11.» hay una «y» sola, sin i ni punto. No es «yi».
+#  - 002_12: el último signo es un óvalo cerrado que sale hacia la l: «ol», probable. En «el» la e tiene un trazo interior que aquí no se ve.
+#  - 002_16: el óvalo cruzado está escrito encima del gancho (L^θ) y encima del 29 (29^θ).
+#  - 002_17: entre «li ve.» y «el er. θ» no falta ningún signo.
+002_01: [claro: Don Antonio Briceño Ronquillo, del mi Consº de Castilla.] θ. me. ul
+002_02: pal / h. 60 se x- 2 h xo. el 53. me 22. me ul. mul me. a at 18 vi 2
+002_03: 60 se x- n. y. m. 20 it si m. 46. ot. el. a xa 18 me 8 se x- al sa va
+002_04: lo. xo 8. 54 18. 58. 8. 60. al. 50. et vi lo. vo 18. 31. 47. el. 56. 8. 26 60.
+002_05: 54 11. me 18 se 22. me ya 26 m 22. p. 11 ve xo 26. me 8. vo 18. 47. al
+002_06: y. 2. 50. at xa 8. vo sa 8. me su sa 18. 57 la g 26 50 at xo. 8
+002_07: x. 11. 46 vi 2. 48. 8 26 60 so 18. me le 8. el 40. 48 vo 48. vi lo.
+002_08: vo 18. r. at xa. 50. y. θ x- 2. se 77- x. y 40 lo. 53. 22. 46 ve
+002_09: sa. it m. 26. vo 17. 31. 47. el 56. 22 11. y 57. ot 8. er. pal / h
+002_10: n 18. 13 xu so. 50 at 60. 11. 8. 56. n. 8. 2. g. 31 22. 57 lo. me
+002_11: 11 h. xo. 26. me n 8. 2. el 56. 18. le 22. 2 su. 31. 2. 57 59 g
+002_12: el. m. va si m. 46. 8. m 53. 22. 59. 45. 8. xa n 18. 56. 18 vi ol?
+002_13: me. a. at 18. ve. se 8. 26 xo 60. 22. 11. x sa 18 xa. 50 y. me
+002_14: se. al lo xa. 26. m. vo 18 55. 18. 55. 8. 31. at 8. vo yo. xe. vo.
+002_15: 18. 8. 55. 2 su sa 18. 57 la g. θ 26. ye. 2. 32. sa et. n. 8. me h.
+002_16: 22. 11. vi L^θ 33. 29^θ le. 8. 56. me 8 50 mat 26. me x- 2. 31. 22. f-
+002_17: xo. 8. m 37. vi m 8. 60 se m 8. li ve. el er. θ. [claro: De Madrid]

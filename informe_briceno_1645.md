@@ -73,7 +73,35 @@ no queda texto apartado, así que **no es una prueba**: la prueba es la 2, que p
   - números bajos y letras sueltas para letras: 2 = a, 8 = s, 11 = e, 18 = n, 22 = r, 26 = i; a = f, g = d, h = l, m = o, n = i, x = u, y = z;
   - nomenclátor: 60 = «que», mul = «un ministro», f- = «hecho», mat = «cho»; el óvalo cruzado (o-) y el gancho (L) son nulos.
 - **El secretario abrevia:** se salta sílabas que el lector repone (sa-ca = «sacado», pa-re-ci = «parecido», en-te-n-r = «entender»).
+  **Falso, corregido en la tabla v3:** las sílabas están en la carta; las perdía la copia de consenso.
 - **Dudas:** `ro` (¿20?) = «p» en *prisionero*; `y` = «z» casi siempre, pero en *remitiros* hace falta «mi»; el final «ce en el» por
   *dijeren* no cuadra.
 - **Parentesco con Cárdenas 1650 (inferido):** la misma estructura (filas de cinco, sílabas cambiadas, 60 = «que»), con otras
   consonantes. La prueba 1 mostró que no es la misma tabla.
+
+## Tabla v3 y copia de edición (2026-12-29; edición, no prueba)
+
+**Origen.** Cyphersolver (https://github.com/dbourdeau/cyphersolver/issues/4892) vio que el consenso había perdido 27 tramos con la l de lazo y que en la copia del
+lector A están las sílabas que dimos por abreviadas. Propuso lo = do, le = de, li = di, leyó 20 donde copiamos «ro» y pidió mirar cuatro signos.
+
+**Qué se ha hecho.** `resultados/transcripcion_v2_cifra_edicion.txt` (copia del lector A con cada diferencia mirada en la foto),
+`resultados/transcripcion_v2_descifrado_edicion.txt`, `analisis/tabla_v3.py` → `resultados/lectura_tabla_v3.txt` y `resultados/tabla_v3.tsv`.
+Las copias a ciegas, el consenso y las pruebas selladas no se tocan.
+
+**Comprobado en la foto:**
+- 002_03: «20», no «ro».
+- 002_05: «47», no «37»: *desconfianza* sale con «ni» donde hace falta «fi». Descuido del secretario (inferido: 47 = «ni» en *convenientes* y
+  *conveniente*, y 37 = «fi» en *oficios*).
+- 002_09: «y» sola, no «yi» (inferido: falta la i).
+- 002_12: «ol», probable: óvalo cerrado, sin el trazo interior de la e.
+- 002_17: «li ve. el er. θ», sin huecos. El descifrado dice «se os dizen en el», no «dijeren el»: la z de esa mano baja como una j (igual en «hizo» y
+  «Paz») y la n final está corregida con un borrón. La cifra da «dice en el».
+
+**Medido:** 0,972 con la misma medida que la v2 (0,941); 0,992 con la copia corregida del descifrado y las abreviaturas desarrolladas; 119 de 122
+palabras enteras. Fallan *desconfianza*, *remitiros* y *dizen*.
+
+**Inferido:**
+- `me` y `le` valen las dos «de»; la fila l→d queda completa salvo `lu`, que no sale.
+- `mul` = «ministro»: el «un» va escrito delante (`ul`).
+- El óvalo cruzado suelto (θ) sale cuatro veces, siempre entre frases: al empezar, tras «paz», tras «Santidad» y al acabar. En la línea 16 está encima
+  del gancho y del 29, y ninguno de los dos suena: parece anularlos.
